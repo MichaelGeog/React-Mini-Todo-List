@@ -1,7 +1,6 @@
 # 📝 Todo List Application
 
 A simple **React + Vite** Todo List app with basic CRUD functionality.  
-Built as part of the **Per Scholas 2025 Lab Assignment**.  
 
 ---
 
